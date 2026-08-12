@@ -2,6 +2,9 @@
 
 🎮 Revenge – 2D Action Platformer Game
 
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+
 **Revenge**, Unity oyun motoru kullanılarak geliştirilmiş 2D aksiyon/platform türünde bir oyundur. Projede karakter animasyonları, düşman yapay zekâsı, saldırı/movement mekanikleri ve çevresel görseller yer almaktadır. Amaç, oyuncuya akıcı ve eğlenceli bir oynanış deneyimi sunmaktır.
 
 ---
